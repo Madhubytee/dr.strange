@@ -1,0 +1,4 @@
+hand_landmarker.task
+__pycache__/
+*.pyc
+check_cam.py
